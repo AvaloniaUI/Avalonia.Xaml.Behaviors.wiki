@@ -8,8 +8,6 @@
 * Custom Behaviors
   - [CustomBehavior](https://github.com/wieslawsoltes/AvaloniaBehaviors/wiki/CustomBehavior)
   - [CustomAction](https://github.com/wieslawsoltes/AvaloniaBehaviors/wiki/CustomAction)
-  - [PopupAction](https://github.com/wieslawsoltes/AvaloniaBehaviors/wiki/PopupAction)
-* Other Behaviors
   - [BindTagToVisualRootDataContextBehavior](https://github.com/wieslawsoltes/AvaloniaBehaviors/wiki/BindTagToVisualRootDataContextBehavior)
   - [DragPositionBehavior](https://github.com/wieslawsoltes/AvaloniaBehaviors/wiki/DragPositionBehavior)
   - [FocusOnAttachedToVisualTreeBehavior](https://github.com/wieslawsoltes/AvaloniaBehaviors/wiki/FocusOnAttachedToVisualTreeBehavior)
