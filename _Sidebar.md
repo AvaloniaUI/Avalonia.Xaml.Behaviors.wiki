@@ -7,7 +7,6 @@
   - [InvokeCommandAction](https://github.com/wieslawsoltes/AvaloniaBehaviors/wiki/InvokeCommandAction)
 * Custom Behaviors
   - [CustomBehavior](https://github.com/wieslawsoltes/AvaloniaBehaviors/wiki/CustomBehavior)
-  - [DragPositionBehavior](https://github.com/wieslawsoltes/AvaloniaBehaviors/wiki/DragPositionBehavior)
   - [ShowPointerPositionBehavior](https://github.com/wieslawsoltes/AvaloniaBehaviors/wiki/ShowPointerPositionBehavior)
   - [CustomAction](https://github.com/wieslawsoltes/AvaloniaBehaviors/wiki/CustomAction)
   - [PopupAction](https://github.com/wieslawsoltes/AvaloniaBehaviors/wiki/PopupAction)
