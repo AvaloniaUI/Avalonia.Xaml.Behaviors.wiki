@@ -1,4 +1,4 @@
-Binds `Grid`'s control (named `grid`) `Tag` property to `UserControl`'s `DataContext` property. This can be used in any `DataTemplate` to access `VisualRoot`'s `DataContext`.
+Binds `Grid`'s control (named `grid`) `Tag` property to `UserControl`'s `DataContext` property. This can be used in any `DataTemplate` to access `VisualRoot`'s `DataContext` like `UserControl` or `Window`.
 
 ```XAML
 <UserControl xmlns="https://github.com/avaloniaui"
