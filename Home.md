@@ -49,14 +49,14 @@ Open `AvaloniaBehaviors.sln` in selected IDE and run `Build` command.
 
 Open up a Powershell prompt and execute the bootstrapper script:
 ```PowerShell
-PS> .\build.ps1 -Target "Default" -Platform "Any CPU" -Configuration "Release"
+.\build.ps1
 ```
 
 ### Build on Linux/OSX using script
 
 Open up a terminal prompt and execute the bootstrapper script:
 ```Bash
-$ ./build.sh --target "Default" --platform "Any CPU" --configuration "Release"
+$ ./build.sh
 ```
 
 ## NuGet
