@@ -47,16 +47,29 @@ Open `AvaloniaBehaviors.sln` in selected IDE and run `Build` command.
 
 ### Build on Windows using script
 
-Open up a Powershell prompt and execute the bootstrapper script:
-```PowerShell
+* [.NET Core](https://www.microsoft.com/net/download?initial-os=windows).
+
+Open up a command-prompt and execute the commands:
+```
 .\build.ps1
 ```
 
-### Build on Linux/OSX using script
+### Build on Linux using script
 
-Open up a terminal prompt and execute the bootstrapper script:
-```Bash
-$ ./build.sh
+* [.NET Core](https://www.microsoft.com/net/download?initial-os=linux).
+
+Open up a terminal prompt and execute the commands:
+```
+./build.sh
+```
+
+### Build on OSX using script
+
+* [.NET Core](https://www.microsoft.com/net/download?initial-os=macos).
+
+Open up a terminal prompt and execute the commands:
+```
+./build.sh
 ```
 
 ## NuGet
